@@ -14,7 +14,7 @@ AI diagnosis and deployment firm for small businesses. Stratum 137 finds the con
 
 ## Free resources
 
-- Understanding AI in 2026 (AI 101) — a plain-English field guide for small business owners: the three platforms (Claude, ChatGPT, Google Gemini) honestly compared, the five layers of a working AI office, built-in memory vs a Company Brain explained, honest capability maturity ratings, and a 2022–2026 timeline. https://stratum137.com/understanding-ai.html
+- Understanding AI in 2026 (AI 101, December 2026 edition) — a plain-English field guide for small business owners: the five major platforms (Claude, ChatGPT, Google Gemini, Microsoft Copilot, Grok) honestly compared, the five layers of a working AI office, why written skills (the open SKILL.md standard) replaced custom-built agents, built-in memory vs a Company Brain, honest capability maturity ratings, and a 2022–2026 timeline. https://stratum137.com/understanding-ai.html
 
 ## Service area
 

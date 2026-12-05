@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Understanding AI in 2026 — A Plain-English Field Guide | Stratum 137</title>
-<meta name="description" content="What AI can actually do for a small business in 2026, in plain English: the big five platforms, what comes in the box, what memory really is, and where the value hides. No hype, no jargon.">
+<meta name="description" content="What AI can actually do for a small business in 2026, in plain English: the big five platforms, why skills replaced custom agents, what memory really is, and where the value hides. No hype, no jargon.">
 <link rel="canonical" href="https://stratum137.com/understanding-ai.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://stratum137.com/understanding-ai.html">
 <meta property="og:title" content="Understanding AI in 2026 — A Plain-English Field Guide">
-<meta property="og:description" content="The big five AI platforms, what comes in the box, what memory really is, and where the value hides for a small business. No hype, no jargon.">
-<meta property="og:image" content="https://stratum137.com/assets/og/ai-101.png">
+<meta property="og:description" content="The big five AI platforms, why skills replaced custom agents, what memory really is, and where the value hides for a small business. No hype, no jargon.">
+<meta property="og:image" content="https://stratum137.com/assets/og/ai-101.png?v=202612">
 <meta property="og:site_name" content="Stratum 137">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Understanding AI in 2026 — A Plain-English Field Guide">
-<meta name="twitter:description" content="What AI can actually do for a small business today — the platforms, the memory question, and where the value hides.">
-<meta name="twitter:image" content="https://stratum137.com/assets/og/ai-101.png">
+<meta name="twitter:description" content="What AI can actually do for a small business today — the platforms, skills vs. agents, the memory question, and where the value hides.">
+<meta name="twitter:image" content="https://stratum137.com/assets/og/ai-101.png?v=202612">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <script type="application/ld+json">
 {
@@ -24,8 +24,8 @@
   "headline": "Understanding AI in 2026 — A Plain-English Field Guide for Small Business",
   "author": { "@type": "Person", "name": "David Jones" },
   "publisher": { "@type": "Organization", "name": "Stratum 137", "url": "https://stratum137.com/" },
-  "description": "What AI can actually do for a small business in 2026: the big five platforms, built-in memory vs a Company Brain, and where the value hides.",
-  "dateModified": "2026-10-07"
+  "description": "What AI can actually do for a small business in 2026: the big five platforms, skills vs. custom agents, built-in memory vs a Company Brain, and where the value hides.",
+  "dateModified": "2026-12-05"
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -120,6 +120,39 @@
 .ua-table td strong { color: var(--text); }
 .ua-table tr:last-child td { border-bottom: none; }
 .ua-fineprint { color: var(--text-faint); font-size: 0.78rem; margin-top: 14px; }
+
+/* skills, not agents */
+.ua-skills { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: start; margin-top: 10px; }
+@media (max-width: 960px) { .ua-skills { grid-template-columns: 1fr; gap: 36px; } }
+.ua-skills-copy p { color: var(--text-dim); font-size: 0.98rem; margin-top: 14px; max-width: 560px; }
+.ua-skills-copy p strong { color: var(--text); }
+.ua-file {
+  background: #0b1020; color: #d7dde8; border-radius: var(--radius);
+  box-shadow: var(--shadow-md); overflow: hidden; min-width: 0;
+  font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 0.84rem; line-height: 1.65;
+}
+.ua-file-bar { display: flex; align-items: center; gap: 10px; padding: 11px 18px; border-bottom: 1px solid rgba(255,255,255,0.08); color: #8a93a6; font-size: 0.76rem; letter-spacing: 0.02em; }
+.ua-file-bar b { color: #e8ecf3; font-weight: 600; }
+.ua-file-bar .dots { display: inline-flex; gap: 6px; margin-right: 6px; }
+.ua-file-bar .dots i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.16); display: block; }
+.ua-file pre { margin: 0; padding: 18px 20px 22px; white-space: pre-wrap; word-break: break-word; font: inherit; }
+.ua-file .k { color: #5eead4; }
+.ua-file .c { color: #7f8aa0; }
+.ua-file .h { color: #ffffff; font-weight: 700; }
+.ua-file-note { color: var(--text-faint); font-size: 0.8rem; margin-top: 12px; }
+@media (max-width: 540px) { .ua-file { font-size: 0.74rem; } .ua-file pre { padding: 16px 16px 18px; } }
+.ua-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 64px; padding-top: 34px; border-top: 1px solid var(--border); counter-reset: step; }
+@media (max-width: 860px) { .ua-steps { grid-template-columns: 1fr; gap: 22px; } }
+.ua-step { counter-increment: step; }
+.ua-step::before { content: counter(step, decimal-leading-zero); display: block; font-family: var(--font-display); font-weight: 700; color: var(--teal); letter-spacing: 0.08em; font-size: 0.85rem; margin-bottom: 6px; }
+.ua-step h4 { font-family: var(--font-display); font-size: 1.05rem; }
+.ua-step p { color: var(--text-dim); font-size: 0.9rem; margin-top: 4px; }
+.ua-cautions { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 40px; }
+@media (max-width: 860px) { .ua-cautions { grid-template-columns: 1fr; } }
+.ua-caution { padding: 20px 22px; border-radius: 12px; background: #fff7ed; border: 1px solid #fed7aa; }
+.ua-caution h4 { font-size: 0.96rem; font-weight: 600; color: #7c2d12; }
+.ua-caution p { color: #57534e; font-size: 0.88rem; margin-top: 4px; }
 </style>
 <!-- analytics: first-party, cookieless (Umami on Stratum 137 infra) -->
 <script defer src="/x/s.js" data-website-id="5aa712d6-71df-41a2-8259-e4613404477b" data-domains="stratum137.com" data-performance="true"></script>
@@ -157,15 +190,15 @@
 
   <section class="ua-hero">
     <div class="container">
-      <div class="eyebrow">AI 101 — October 2026 Edition</div>
+      <div class="eyebrow">AI 101 — December 2026 Edition</div>
       <h1>Understanding AI today.<br><span class="accent">In plain English.</span></h1>
-      <p class="lead center">No hype, no jargon, no doom. Here's what the AI on your computer can actually do for a small business right now, what the big platforms give you out of the box, and where the real value hides. Ten minutes, and you'll know more than most consultants charging for this.</p>
+      <p class="lead center">No hype, no jargon, no doom. Here's what the AI on your computer can actually do for a small business right now, what the big platforms give you out of the box, why written skills replaced custom-built agents, and where the real value hides. Ten minutes, and you'll know more than most consultants charging for this.</p>
 
       <div class="ua-stats" role="list">
         <div class="ua-stat" role="listitem">
-          <div class="num"><span class="count" data-count="5">0</span>/5</div>
-          <div class="what">major AI platforms now remember you</div>
-          <div class="why">Claude, ChatGPT, Copilot, Grok, and Gemini all ship built-in memory — though Gemini still leaves it off business accounts. "AI forgets everything" is a myth.</div>
+          <div class="num"><span class="count" data-count="4">0</span>/5</div>
+          <div class="what">major AI platforms now take the same skill file</div>
+          <div class="why">Claude, ChatGPT, Copilot, and Gemini all load skills in one open format. Write your playbook once, and it travels with you.</div>
         </div>
         <div class="ua-stat" role="listitem">
           <div class="num">$<span class="count" data-count="7">0</span><span style="font-size:0.5em">/user</span></div>
@@ -178,12 +211,12 @@
           <div class="why">Everyone's using it; fewer than one in four have decided the rules. The gap isn't technology — it's setup and governance.</div>
         </div>
         <div class="ua-stat" role="listitem">
-          <div class="num"><span class="count" data-count="900">0</span>+</div>
+          <div class="num"><span class="count" data-count="1289">0</span></div>
           <div class="what">connectors in Claude's directory alone</div>
-          <div class="why">Email, calendar, accounting, CRM — and Zapier bridges 9,000+ more apps. Connecting them correctly is the whole game.</div>
+          <div class="why">Email, calendar, accounting, CRM — the tools are already wired. Connecting them correctly, with the right permissions, is the whole game.</div>
         </div>
       </div>
-      <p class="ua-fineprint" style="text-align:center; margin-top:18px;">Sources: vendor pricing and help pages, checked October 7, 2026; AI-policy figure from the Pax8 SMB AI Pulse, Q2 2026 (402 U.S. small and mid-size businesses). We keep this page current — it's the same brief we work from.</p>
+      <p class="ua-fineprint" style="text-align:center; margin-top:18px;">Sources: vendor pricing, help, and release-note pages, checked December 5, 2026; AI-policy figure from the Pax8 SMB AI Pulse, Q2 2026 (402 U.S. small and mid-size businesses). We keep this page current — it's the same brief we work from.</p>
     </div>
     <div class="hero-glow"></div>
   </section>
@@ -201,8 +234,8 @@
         </div>
         <div role="img" aria-label="The five layers of a working AI office, from platform at the bottom to guardrails at the top">
           <div class="ua-layer"><h4><span>LAYER 5</span>Guardrails</h4><p>Approval rules, folder fences, data retention — what it may do alone vs. what waits for you.</p></div>
-          <div class="ua-layer"><h4><span>LAYER 4</span>Automations</h4><p>The scheduled, repeating jobs: inbox triage, morning brief, follow-up tracking, weekly review.</p></div>
-          <div class="ua-layer"><h4><span>LAYER 3</span>The Company Brain</h4><p>Your business knowledge — customers, pricing, voice — in files you own. Portable to any platform.</p></div>
+          <div class="ua-layer"><h4><span>LAYER 4</span>Automations</h4><p>Scheduled jobs that run your skills: inbox triage, morning brief, follow-ups, weekly review. The AI brings in its own helpers; your skills tell them how.</p></div>
+          <div class="ua-layer"><h4><span>LAYER 3</span>Skills &amp; the Company Brain</h4><p>How you quote, how you sound, how you handle a complaint — written as skill files you own. The same file works across platforms.</p></div>
           <div class="ua-layer"><h4><span>LAYER 2</span>Connections</h4><p>Email, calendar, files, and your business tools — wired in and permissioned correctly.</p></div>
           <div class="ua-layer"><h4><span>LAYER 1</span>The Platform</h4><p>Claude, ChatGPT, Gemini, Copilot, or Grok. Powerful, cheap, and completely unconfigured out of the box.</p></div>
         </div>
@@ -225,16 +258,17 @@
           </thead>
           <tbody>
             <tr><td>Best fit</td><td><strong>Deep work in your real files</strong> — one app across desktop, web, and phone</td><td><strong>The team habit</strong> — what your people probably already open</td><td><strong>Workspace shops</strong> — already inside Gmail, Docs, Sheets</td><td><strong>Microsoft shops</strong> — already in Outlook, Teams, Excel</td><td><strong>Hands-off agents</strong> plus live search across the web and X</td></tr>
-            <tr><td>Newest model</td><td>Opus 5.5 and Sonnet 5.5 (Sept 2026)</td><td>GPT-6 Astra (Sept 2026)</td><td>Gemini 3.8 Flash; Gemini 4 announced, not yet available</td><td>Your pick: GPT-6 or Claude 5.5, or Auto</td><td>Grok 4.7 (Sept 2026)</td></tr>
-            <tr><td>Business entry price</td><td>Team $25/seat monthly, $20 annual · Pro $20/mo for one person</td><td>Business $25/seat monthly, $20 annual</td><td>Included in Workspace from $7/user; $14 for Docs and Drive (annual)</td><td>$18/user add-on to Microsoft 365 (annual promo through Dec 31; $21 list)</td><td>SuperGrok $30/mo for one person; Business seats — confirm with xAI</td></tr>
-            <tr><td>Built-in memory</td><td>Yes — editable topics, project-scoped; each person opts in on Team</td><td>Yes — auto-updating, project-only option</td><td>Personal accounts only — <strong>business accounts excluded</strong></td><td>Yes — on by default, still labeled preview</td><td>Yes — across chats and in Grok Bot</td></tr>
-            <tr><td>Knows your company docs</td><td>Connectors (Drive, Microsoft 365, Docs and Sheets), projects, and your folders</td><td>"Company Knowledge" searches your connected apps</td><td>Gemini Notebook, grounded on your Drive</td><td>Your Microsoft 365 email and files</td><td>Connectors: Google Workspace, Outlook, SharePoint, Notion</td></tr>
-            <tr><td>No-code automation</td><td>Scheduled tasks that run in the cloud, laptop closed</td><td>Scheduled and triggered tasks; workspace agents</td><td>Workspace Studio agents</td><td>Built-in agents plus Copilot Studio</td><td>Grok Bot: always-on agents; scheduled automations</td></tr>
-            <tr><td>The catch</td><td>Richest setup surface — most to configure</td><td>Chat and ChatGPT Work run different models; defaults are loose</td><td>Strongest features hidden behind admin switches</td><td>Costs on top of your 365 seat; admins can't limit what memory keeps</td><td>Personal plans train on your data — business use needs Business or Enterprise</td></tr>
+            <tr><td>Newest model</td><td>Fable 5.2 (Nov 2026) at the top; Opus 5.5 and Sonnet 5.5 for everyday work</td><td>GPT-6.1 Terra on Business (Oct 2026); GPT-6.2 in preview</td><td>Gemini 4 (Oct 2026) in the Gemini app on paid plans; reaching Workspace piece by piece</td><td>Your pick of OpenAI or Claude models, or Auto — the newest bill per use</td><td>Grok 4.7 — still xAI's top model</td></tr>
+            <tr><td>Business entry price</td><td>Team $25/seat monthly, $20 annual · Pro $20/mo ($17 annual) for one person</td><td>Business $25/seat monthly, $20 annual</td><td>Included in Workspace from $7/user; $14 for Docs and Drive (annual)</td><td>$21/user add-on to Microsoft 365 ($18 first year if you commit annually by Dec 31, 2026)</td><td>SuperGrok $30/mo for one person; Business seats — confirm with xAI</td></tr>
+            <tr><td>Built-in memory</td><td>Yes — editable topics, project-scoped; on every plan, including Team</td><td>Yes — saved memories; memory of past chats still "coming soon" on Business</td><td>Personal accounts only — <strong>business accounts excluded</strong></td><td>Yes — on by default</td><td>Yes — across chats and in Grok Bot</td></tr>
+            <tr><td>Skills (your playbooks)</td><td><strong>Yes, every plan</strong> — Team owners can push a skill to the whole company</td><td><strong>Yes, beta on Business</strong> — or build one by showing it the task</td><td><strong>Yes, in the Gemini app</strong> — on Workspace, check with your admin</td><td><strong>Yes</strong> — upload a skill file to Copilot or Copilot Studio</td><td>Not documented yet</td></tr>
+            <tr><td>Knows your company docs</td><td>Connectors (Drive, Microsoft 365, Docs and Sheets), projects, and your folders</td><td>"Company Knowledge" searches your connected apps, plus new accounting and Salesforce plugins</td><td>Gemini Notebook, grounded on your Drive</td><td>Your Microsoft 365 email and files</td><td>Connectors: Google Workspace, Outlook, SharePoint, Notion</td></tr>
+            <tr><td>No-code automation</td><td>Scheduled tasks that run in the cloud, laptop closed</td><td>Scheduled and triggered tasks; workspace agents; background agents</td><td>Workspace Studio agents, on every plan</td><td>Built-in agents plus Copilot Studio</td><td>Grok Bot: always-on agents; scheduled automations</td></tr>
+            <tr><td>The catch</td><td>Richest setup surface — most to configure</td><td>Features shift monthly; defaults are loose</td><td>Strongest features hidden behind admin switches</td><td>Costs on top of your 365 seat; newest models and custom agents bill per use</td><td>Personal plans train on your data — business use needs Business or Enterprise</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="ua-fineprint">Pricing per vendor list prices, checked October 7, 2026. Promotional and intro prices expire — always confirm current pricing before you buy. We don't take commissions from any platform; this table is what we'd tell a friend.</p>
+      <p class="ua-fineprint">Pricing per vendor list prices, checked December 5, 2026. Promotional and intro prices expire — always confirm current pricing before you buy. We don't take commissions from any platform; this table is what we'd tell a friend.</p>
     </div>
   </section>
 
@@ -262,14 +296,62 @@
           <p class="sub">What we build — business knowledge you own</p>
           <ul>
             <li>Deliberately written: customers, jobs, pricing rules, your voice</li>
-            <li>Plain files you can open, read, and correct in one place</li>
-            <li>Works on Claude, ChatGPT, Gemini, Copilot, or Grok — switch anytime, keep everything</li>
+            <li>Plain files and skills you can open, read, and correct in one place</li>
+            <li>Works across Claude, ChatGPT, Gemini, and Copilot — switch anytime, keep everything</li>
             <li>Backed up like any file — it can't silently vanish</li>
             <li>New employee's AI knows the business on day one</li>
           </ul>
         </div>
       </div>
       <p class="lead center" style="margin-top:30px; max-width:680px; margin-left:auto; margin-right:auto;">Memory is a nice-to-have. The Company Brain is infrastructure. <a href="services.html" style="color:var(--teal);">It's built into every engagement we run →</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="skills" style="border-top: 1px solid var(--border);">
+    <div class="container">
+      <div class="ua-skills">
+        <div class="ua-skills-copy">
+          <div class="eyebrow">The Shift</div>
+          <h2>Skills, not agents.</h2>
+          <p class="lead" style="margin-top:14px">A year ago the advice was to build a custom AI agent for every job. Today's models are smart enough to bring in their own helpers. What they don't have is your playbook.</p>
+          <p>A <strong>skill</strong> is a short written procedure — how you quote a job, answer a complaint, or close out the month — saved as a plain file. The AI reads each skill's one-line description, and when a task matches, it opens the file and follows your steps.</p>
+          <p>In October the skill format became an open standard under the Linux Foundation, and Claude, ChatGPT, Copilot, and Gemini all load it. The old one-platform versions are going away: Custom GPTs retire December 11, and Google is turning Gems into skills. <strong>The work worth doing now is writing your playbook down</strong> — not building software around it.</p>
+        </div>
+        <div>
+          <figure class="ua-file" aria-label="Example of a skill file: a short written procedure for quoting a job">
+            <div class="ua-file-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><b>quote-a-job</b> / SKILL.md</div>
+<pre><span class="c">---</span>
+<span class="k">name:</span> quote-a-job
+<span class="k">description:</span> Use when a customer asks for a price
+  on a repair or install.
+<span class="c">---</span>
+
+<span class="h"># How we quote a job</span>
+1. Look up the customer's past jobs.
+2. Price labor from our rate card (rates.md).
+3. Same-day or after-hours? Add 15%.
+4. Write it in our voice (voice.md):
+   short, friendly, no jargon.
+5. Never send it. Leave it in my drafts.
+
+<span class="h">## Never</span>
+<span class="c">- Promise a finish date without checking
+  the schedule.</span></pre>
+          </figure>
+          <p class="ua-file-note">An example skill. One plain file, written once, used on every quote — by you, your team, and the AI.</p>
+        </div>
+      </div>
+
+      <div class="ua-steps">
+        <div class="ua-step"><h4>Pick three jobs</h4><p>The ones you explain over and over: quoting, scheduling, answering the same five customer questions.</p></div>
+        <div class="ua-step"><h4>Write each one down</h4><p>The steps, one good example, and the things it must never do. A page, not a manual.</p></div>
+        <div class="ua-step"><h4>Load them and test</h4><p>Add them as skills and try them on real work. If one doesn't kick in, call it by name.</p></div>
+      </div>
+
+      <div class="ua-cautions">
+        <div class="ua-caution"><h4>Skills don't always kick in on their own.</h4><p>In one public test, the AI skipped the relevant skill more than half the time. A clear description fixes most of it; naming the skill fixes the rest.</p></div>
+        <div class="ua-caution"><h4>Never install a stranger's skill.</h4><p>Researchers have found malicious skills in public directories. Write your own, or use ones from vendors you already trust.</p></div>
+      </div>
     </div>
   </section>
 
@@ -287,8 +369,8 @@
         <div class="ua-cap-row"><div class="cap-head"><h4>Spreadsheet analysis</h4><span class="cap-tag">Ready now</span></div><p>Finding the broken formula, explaining the numbers, showing its math. Verify money figures — it shows the work so you can.</p><div class="ua-meter"><i data-w="85"></i></div></div>
         <div class="ua-cap-row"><div class="cap-head"><h4>Scheduled multi-step automations</h4><span class="cap-tag">Ready with setup</span></div><p>Morning briefings, follow-up tracking, weekly reviews — solid when the connections and guardrails are configured right.</p><div class="ua-meter"><i data-w="78"></i></div></div>
         <div class="ua-cap-row"><div class="cap-head"><h4>Answering your phones</h4><span class="cap-tag">Ready with setup</span></div><p>AI receptionists book real jobs 24/7. Needs proper training on your business and a human escape hatch.</p><div class="ua-meter"><i data-w="75"></i></div></div>
-        <div class="ua-cap-row"><div class="cap-head"><h4>Acting alone across your tools</h4><span class="cap-tag watch">Supervise it</span></div><p>Agents that browse, click, and buy on your behalf are improving fast — keep approval checkpoints on anything that spends or sends.</p><div class="ua-meter"><i data-w="55"></i></div></div>
-        <div class="ua-cap-row"><div class="cap-head"><h4>Being right about facts, unsupervised</h4><span class="cap-tag watch">Supervise it</span></div><p>Still confidently wrong sometimes. The fix is grounding it in your documents — another job for the Company Brain.</p><div class="ua-meter"><i data-w="60"></i></div></div>
+        <div class="ua-cap-row"><div class="cap-head"><h4>Acting alone across your tools</h4><span class="cap-tag watch">Supervise it</span></div><p>Today's AI can split a big job across its own helpers and work for hours unsupervised. Keep approval checkpoints on anything that spends or sends.</p><div class="ua-meter"><i data-w="55"></i></div></div>
+        <div class="ua-cap-row"><div class="cap-head"><h4>Being right about facts, unsupervised</h4><span class="cap-tag watch">Supervise it</span></div><p>Still confidently wrong sometimes. The fix is grounding it in your documents and skills — another job for the Company Brain.</p><div class="ua-meter"><i data-w="60"></i></div></div>
       </div>
     </div>
   </section>
@@ -304,7 +386,8 @@
         <div class="ua-tl-item"><div class="yr">2024</div><h4>AI gets tools</h4><p>Models start reading files, browsing, and calling other software. The chatbot becomes a worker with hands.</p></div>
         <div class="ua-tl-item"><div class="yr">2025</div><h4>AI moves into the office</h4><p>Desktop AI arrives — working in real folders, connected to email and calendars. Memory ships. Agents run scheduled jobs while you sleep.</p></div>
         <div class="ua-tl-item"><div class="yr">2026</div><h4>The AI office goes mainstream</h4><p>Every major platform bundles memory, connectors, and no-code agents into business plans. The technology stopped being the hard part — <strong>setup became the hard part.</strong> That's the moment we built Stratum 137 for.</p></div>
-        <div class="ua-tl-item"><div class="yr">Fall 2026</div><h4>Agents that don't clock out</h4><p>GPT-6 and Claude Opus 5.5 raise the ceiling. OpenAI and xAI ship always-on agents with their own cloud computers; Claude's scheduled tasks keep running with your laptop closed; Copilot lets you pick the model. The tools got smarter again — <strong>and setup is still the hard part.</strong></p></div>
+        <div class="ua-tl-item"><div class="yr">Fall 2026</div><h4>Agents that don't clock out</h4><p>GPT-6, Claude Opus 5.5, and Gemini 4 raise the ceiling. OpenAI and xAI ship always-on agents with their own cloud computers; Claude's scheduled tasks keep running with your laptop closed; Copilot lets you pick the model. The tools got smarter again — <strong>and setup is still the hard part.</strong></p></div>
+        <div class="ua-tl-item"><div class="yr">Late 2026</div><h4>Skills become the standard</h4><p>The skill format goes open under the Linux Foundation and lands in Claude, ChatGPT, Copilot, and Gemini. The models now hand work to their own helpers. The question stopped being "which agent should I build?" and became <strong>"is my playbook written down?"</strong></p></div>
       </div>
     </div>
   </section>
@@ -362,12 +445,12 @@
   // count-up stat tiles
   function countUp(el) {
     var target = parseInt(el.getAttribute('data-count'), 10);
-    if (reduce) { el.textContent = target; return; }
+    if (reduce) { el.textContent = target.toLocaleString('en-US'); return; }
     var dur = 1200, t0 = null;
     function tick(t) {
       if (!t0) t0 = t;
       var p = Math.min((t - t0) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US');
       if (p < 1) requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
@@ -387,7 +470,7 @@
     }, { threshold: 0.4 });
     document.querySelectorAll('.count, .ua-meter i').forEach(function (el) { io.observe(el); });
   } else {
-    document.querySelectorAll('.count').forEach(function (el) { el.textContent = el.getAttribute('data-count'); });
+    document.querySelectorAll('.count').forEach(function (el) { el.textContent = parseInt(el.getAttribute('data-count'), 10).toLocaleString('en-US'); });
     document.querySelectorAll('.ua-meter i').forEach(fillMeter);
   }
 })();
